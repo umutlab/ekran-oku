@@ -1,0 +1,9 @@
+/target/
+/out/
+/dist-build/
+/translate-en_tr-1_5/
+/*.zip
+/*.log
+/*.exe
+/qa/
+/release/
